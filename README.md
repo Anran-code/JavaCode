@@ -17,7 +17,7 @@
 | **JavaCode（本仓库）** | 完整 Java 练习、实战项目源码、原始学习笔记 |
 | **[JavaKnowledgeBase](https://github.com/Anran-code/JavaKnowledgeBase)** | 知识库网站、整理后的章节、全书目录与阅读组件 |
 
-知识库当前出版版本为 **[v0.1](https://github.com/Anran-code/JavaKnowledgeBase/tree/v0.1)**：已整理 Java 基础的 10 个小节，并建立 8 个部分、24 个章节与专题的目录。其余章节已关联现有资料，正文会逐步整理。
+知识库当前出版版本为 **[v0.1.4](https://github.com/Anran-code/JavaKnowledgeBase/releases/tag/v0.1.4)**：课程各部分均可阅读，本次加入期末测试的四道练习与算法复盘。
 
 **目前 Web 应用需在本机启动，尚未部署公共在线阅读地址。** 上面的链接是应用源码仓库；启动方法见下文，也可查看其 [README](https://github.com/Anran-code/JavaKnowledgeBase#readme) 和 [出版更新记录](https://github.com/Anran-code/JavaKnowledgeBase/blob/main/CHANGELOG.md)。
 
@@ -43,7 +43,8 @@
 | [15-file-io](15-file-io/) | 文件、字节流、字符流、文件复制及其他 IO 流 |
 | [16-thread](16-thread/) | 线程、同步、线程池与综合练习 |
 | [17-net](17-net/) | UDP、TCP、多客户端通信与简单 B/S 示例 |
-| [18-junit-reflect-annotation-proxy](18-junit-reflect-annotation-proxy/) | 当前继续学习的单元测试、反射与注解；具体进度以源码为准 |
+| [18-junit-reflect-annotation-proxy](18-junit-reflect-annotation-proxy/) | 单元测试、反射、注解与动态代理 |
+| [19-final-exam](19-final-exam/) | 期末测试：双色球、囚犯淘汰、景点统计与分数背包 |
 
 ## 项目实战
 
